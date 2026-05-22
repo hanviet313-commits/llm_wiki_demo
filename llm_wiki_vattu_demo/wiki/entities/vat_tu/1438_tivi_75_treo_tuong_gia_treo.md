@@ -1,0 +1,41 @@
+---
+type: vat_tu
+stt: "1438"
+title: "Tivi 75'' treo tường + giá treo"
+category: "Hàng hóa/Vật tư"
+unit: "Cái"
+price: "19.000.000"
+date: "18/12/2025"
+---
+
+# Tivi 75'' treo tường + giá treo
+
+## Thông tin định giá
+
+| Trường | Giá trị |
+|---|---|
+| STT | 1438 |
+| Loại hàng hóa | Hàng hóa/Vật tư |
+| Tên hàng hóa | Tivi 75'' treo tường + giá treo |
+| Đơn vị tính | Cái |
+| Giá thẩm định | 19.000.000 |
+| Chứng thư thẩm định | 405/2025/392/CTTĐG-VNVIC |
+| Ngày thẩm định | 18/12/2025 |
+| Nguồn dữ liệu | ... |
+| Người thẩm định | Bùi Thị Trà Giang |
+
+## Thông số kỹ thuật
+
+UA75DU8500KXXV Tivi 75'' treo tường + giá treo * Tivi 75 inche Model: UA75DU8500KXXV. Xuất xứ: Samsung - Việt Nam Hệ điều hành TizenOS Loại Tivi TV LED Kích thước màn hình 75 inch Độ phân giải: 4K (3.840 x 2.160) Bluetooth (BT5.2) Kết nối: Internet Ethernet (LAN), WiFi 5, Bluetooth, Cổng Digital Audio Out (Optical), Cổng HDMI (3 cổng), Cổng USB (2 cổng), HDMI Audio Return Channel: eARC/ARC. Tính năng: Multi Device Experience (Mobile to TV, Sound Mirroring, Wireless TV On, Tap View); Multi-View, Apple AirPlay. Tích hợp đầu thu kỹ thuật số DVB-T2, trình duyệt Web. Điều khiển tivi bằng điện thoại: Bằng ứng dụng SmartThings Công nghệ hình ảnh: Crystal Processor 4K, High Dynamic Range: HDR, HDR 10+, UHD Dimming, Contrast Enhancer Công nghệ âm thanh: Q-Symphony, Adaptive Sound, Object Tracking Sound - OTS Lite Tổng công suất loa 20W * Giá treo tivi Loại: Khung treo cố định, sử dụng cho tivi 75 inch Chất liệu: Thép sơn tĩnh điện màu đen
+
+## Liên kết tri thức
+
+- [[gia_tham_chieu]]: giá của vật tư này có thể dùng làm căn cứ tham khảo ban đầu.
+- [[vat_tu_tuong_tu]]: dùng để so sánh với vật tư cần định giá.
+- [[quy_tac_chon_gia]]: cần kiểm tra thông số, nguồn và thời điểm trước khi dùng giá.
+- [[nguon_du_lieu]]: chứng thư/nguồn dữ liệu giúp tăng khả năng giải thích.
+- [[second_brain]]: trang này là một đơn vị tri thức trong kho LLM Wiki.
+
+## Ghi chú demo
+
+Trang này được sinh tự động từ `DatabaseExport.csv`. Trong hệ thống hoàn chỉnh, AI Agent có thể đọc trang này để lấy dữ liệu tham chiếu và tạo giải thích cho chuyên viên định giá.
